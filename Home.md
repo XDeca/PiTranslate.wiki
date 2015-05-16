@@ -4,4 +4,4 @@ libcurl is a client-side URL transfer library supporting FTP, FTPS, HTTP, HTTPS,
 class pycurl.Curl
 Creates a new Curl Object which corresponds to a CURL handle in libcurl
 
-
+Reference - http://makezine.com/projects/make-42/universal-translator/
